@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "2026年12月31日诗歌 | 敬拜赞美",
+    "songs": [
+      {
+        "name": "我们成为一家人",
+        "author": "个人上传",
+        "audioUrl": "https://media.jocab.top/%E6%88%91%E4%BB%AC%E6%88%90%E4%B8%BA%E4%B8%80%E5%AE%B6%E4%BA%BA.mp3",
+        "imageUrl": "https://media.jocab.top/%E6%88%91%E4%BB%AC%E6%88%90%E4%B8%BA%E4%B8%80%E5%AE%B6%E4%BA%BA.jpeg",
+        "lrc": ""
+      },
+      {
+        "name": "陪我走过春夏秋冬",
+        "author": "个人上传",
+        "audioUrl": "https://media.jocab.top/%E9%99%AA%E6%88%91%E8%B5%B0%E8%BF%87%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC.mp3",
+        "imageUrl": "https://media.jocab.top/%E9%99%AA%E6%88%91%E8%B5%B0%E8%BF%87%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC.jpeg",
+        "lrc": ""
+      },
+      {
+        "name": "当转眼仰望耶稣",
+        "author": "个人上传",
+        "audioUrl": "https://media.jocab.top/%E5%BD%93%E8%BD%AC%E7%9C%BC%E4%BB%B0%E6%9C%9B%E8%80%B6%E7%A8%A3.mp3",
+        "imageUrl": "https://media.jocab.top/%E5%BD%93%E8%BD%AC%E7%9C%BC%E4%BB%B0%E6%9C%9B%E8%80%B6%E7%A8%A3.jpeg",
+        "lrc": ""
+      },
+      {
+        "name": "没有血没有坛",
+        "author": "个人上传",
+        "audioUrl": "https://media.jocab.top/%E6%B2%A1%E6%9C%89%E8%A1%80%E6%B2%A1%E6%9C%89%E5%9D%9B.mp3",
+        "imageUrl": "https://media.jocab.top/%E6%B2%A1%E6%9C%89%E8%A1%80%E6%B2%A1%E6%9C%89%E5%9D%9B.jpeg",
+        "lrc": ""
+      },
+      {
+        "name": "我是个罪人蒙主恩",
+        "author": "个人上传",
+        "audioUrl": "https://media.jocab.top/%E6%88%91%E6%98%AF%E4%B8%AA%E7%BD%AA%E4%BA%BA%E8%92%99%E4%B8%BB%E6%81%A9.mp3",
+        "imageUrl": "https://media.jocab.top/%E6%88%91%E6%98%AF%E4%B8%AA%E7%BD%AA%E4%BA%BA%E8%92%99%E4%B8%BB%E6%81%A9.jpeg",
+        "lrc": ""
+      },
+      {
+        "name": "荣耀教会",
+        "author": "个人上传",
+        "audioUrl": "https://media.jocab.top/%E8%8D%A3%E8%80%80%E6%95%99%E4%BC%9A.mp3",
+        "imageUrl": "https://media.jocab.top/%E8%8D%A3%E8%80%80%E6%95%99%E4%BC%9A.jpeg",
+        "lrc": ""
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "title": "2026年12月27日诗歌 | 敬拜赞美",
     "songs": [
